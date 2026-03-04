@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }} — Preview</title>
+    {{ wp_head() }}
+</head>
+<body {{ body_class('pw-preview') }}>
+    {{ wp_body_open() }}
+
+    {% include 'partials/header.twig' %}
+
+    <main id="pw-content">
+        {% for section in page.sections %}
+            {% set section_template = 'sections/' ~ section.type ~ '.twig' %}
+            {% if section_template is template_exists %}
+                {% include section_template with { section: section, props: section.props|default({}) } %}
+            {% else %}
+                <div class="pw-placeholder">
+                    <p>Section template not found: <strong>{{ section.type }}</strong></p>
+                </div>
+            {% endif %}
+        {% endfor %}
+    </main>
+
+    {% include 'partials/footer.twig' %}
+
+    {{ wp_footer() }}
+</body>
+</html>

@@ -1,0 +1,10 @@
+<section class="pw-section pw-stats" {% if section.id %}id="{{ section.id }}"{% endif %}>
+    <div class="pw-stats-inner">
+        {% for item in props.items|default([]) %}
+            <div>
+                <div class="pw-stat-value">{{ item.value }}</div>
+                <div class="pw-stat-label">{{ item.label }}</div>
+            </div>
+        {% endfor %}
+    </div>
+</section>

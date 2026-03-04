@@ -1,0 +1,31 @@
+<header class="pw-header" x-data="{ open: false }">
+    <nav class="pw-navbar">
+        <a href="/" class="pw-navbar-logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="6" fill="#1a2e23"/><path d="M7 8h5a4 4 0 010 8H7V8z" fill="#fff"/></svg>
+            Clause
+        </a>
+        <div class="pw-navbar-links">
+            <a href="#">Solutions ▾</a>
+            <a href="#">Customers ▾</a>
+            <a href="#">Pricing</a>
+        </div>
+        <div class="pw-navbar-actions">
+            <a href="#">Log In</a>
+            <a href="#" class="pw-btn-nav">Start Now</a>
+        </div>
+        <button class="pw-navbar-hamburger" @click="open = !open" :aria-expanded="open" aria-label="Toggle menu">
+            <svg x-show="!open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <svg x-show="open" x-cloak width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+        </button>
+    </nav>
+    <div class="pw-mobile-menu" x-show="open" x-collapse x-cloak @click.outside="open = false">
+        <nav class="pw-mobile-menu-inner">
+            <a href="#">Solutions</a>
+            <a href="#">Customers</a>
+            <a href="#">Pricing</a>
+            <hr class="pw-mobile-menu-divider">
+            <a href="#">Log In</a>
+            <a href="#" class="pw-btn-primary pw-mobile-menu-cta">Start Now</a>
+        </nav>
+    </div>
+</header>

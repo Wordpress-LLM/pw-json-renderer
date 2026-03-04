@@ -1,0 +1,6 @@
+{% set variant = props.variant|default('primary') %}
+{% set size = props.size|default('md') %}
+
+<div class="pw-block-button">
+    <a href="{{ props.href|default('#') }}" class="pw-block-btn pw-block-btn--{{ variant }} pw-block-btn--{{ size }}">{{ props.text }}</a>
+</div>

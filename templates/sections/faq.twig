@@ -1,0 +1,35 @@
+<section class="pw-section pw-faq" {% if section.id %}id="{{ section.id }}"{% endif %}>
+    <div class="pw-faq-inner">
+        <div class="pw-faq-header">
+            {% if props.eyebrow %}
+                <div class="pw-section-eyebrow">{{ props.eyebrow }}</div>
+            {% endif %}
+            <h2>{{ props.headline }}</h2>
+            {% if props.subhead %}
+                <p>{{ props.subhead }}</p>
+            {% endif %}
+        </div>
+
+        <div class="pw-faq-list" x-data="{ active: null }">
+            {% for item in props.items|default([]) %}
+                <div class="pw-faq-item" :class="{ 'pw-faq-item--open': active === {{ loop.index0 }} }">
+                    <button
+                        class="pw-faq-trigger"
+                        @click="active = active === {{ loop.index0 }} ? null : {{ loop.index0 }}"
+                        :aria-expanded="active === {{ loop.index0 }}"
+                    >
+                        <span class="pw-faq-question">{{ item.question }}</span>
+                        <span class="pw-faq-icon" :class="{ 'pw-faq-icon--open': active === {{ loop.index0 }} }">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="10" x2="16" y2="10"/><line x1="10" y1="4" x2="10" y2="16" x-show="active !== {{ loop.index0 }}"/></svg>
+                        </span>
+                    </button>
+                    <div x-show="active === {{ loop.index0 }}" x-collapse x-cloak>
+                        <div class="pw-faq-answer">
+                            {{ item.answer }}
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>

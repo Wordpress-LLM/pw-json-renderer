@@ -1,0 +1,11 @@
+{
+    "name": "developer/pw-json-renderer",
+    "description": "JSON-driven page renderer for WordPress using Twig templates.",
+    "type": "wordpress-plugin",
+    "require": {
+        "twig/twig": "^3"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

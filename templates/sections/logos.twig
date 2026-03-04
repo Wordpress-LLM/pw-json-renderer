@@ -1,0 +1,12 @@
+<section class="pw-section pw-logos" {% if section.id %}id="{{ section.id }}"{% endif %}>
+    <div class="pw-logos-inner">
+        {% if props.heading %}
+            <span class="pw-logos-label">{{ props.heading }}</span>
+        {% endif %}
+        <div class="pw-logos-list">
+            {% for logo in props.logos|default([]) %}
+                <span>{{ logo }}</span>
+            {% endfor %}
+        </div>
+    </div>
+</section>

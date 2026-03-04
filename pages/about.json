@@ -1,0 +1,43 @@
+{
+    "title": "About",
+    "sections": [
+        {
+            "id": "hero",
+            "type": "hero",
+            "props": {
+                "headline": "About This Project",
+                "subhead": "A lightweight JSON-driven page renderer built on WordPress and Twig."
+            }
+        },
+        {
+            "id": "body",
+            "type": "content",
+            "props": {
+                "blocks": [
+                    {
+                        "id": "about-heading",
+                        "type": "heading",
+                        "props": { "level": 2, "text": "Why JSON Pages?" }
+                    },
+                    {
+                        "id": "about-text",
+                        "type": "richtext",
+                        "props": {
+                            "html": "<p>Sometimes you need a fast way to prototype pages without touching the WordPress editor. This plugin lets you define pages as structured JSON and render them through customizable Twig templates.</p>"
+                        }
+                    },
+                    {
+                        "id": "back-button",
+                        "type": "button",
+                        "props": {
+                            "text": "Back to Home",
+                            "href": "/pw-preview/home",
+                            "variant": "secondary",
+                            "size": "md"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

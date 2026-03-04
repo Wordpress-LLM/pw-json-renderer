@@ -1,0 +1,15 @@
+<section class="pw-section pw-testimonial" {% if section.id %}id="{{ section.id }}"{% endif %}>
+    <div class="pw-testimonial-inner">
+        <div class="pw-testimonial-quote-mark">&ldquo;</div>
+        <blockquote>&ldquo;{{ props.quote }}&rdquo;</blockquote>
+        <div class="pw-testimonial-author">
+            {% if props.avatar %}
+                <img src="{{ props.avatar }}" alt="{{ props.author }}">
+            {% endif %}
+            <strong>{{ props.author }}</strong>
+            {% if props.role %}
+                <span>{{ props.role }}</span>
+            {% endif %}
+        </div>
+    </div>
+</section>

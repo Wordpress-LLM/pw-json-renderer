@@ -1,0 +1,16 @@
+<section class="pw-section pw-cta-banner" {% if section.id %}id="{{ section.id }}"{% endif %}>
+    <div class="pw-cta-banner-inner">
+        <h2>{{ props.headline_html|default(props.headline)|strip_scripts }}</h2>
+        {% if props.ctas is defined and props.ctas|length > 0 %}
+            <div class="pw-cta-banner-actions">
+                {% for cta in props.ctas %}
+                    {% if cta.variant|default('primary') == 'secondary' %}
+                        <a href="{{ cta.href|default('#') }}" class="pw-btn-banner-outline">{{ cta.text }}</a>
+                    {% else %}
+                        <a href="{{ cta.href|default('#') }}" class="pw-btn-banner-fill">{{ cta.text }}</a>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        {% endif %}
+    </div>
+</section>

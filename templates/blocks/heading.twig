@@ -1,0 +1,3 @@
+{% set level = props.level|default(2) %}
+{% set tag = 'h' ~ level %}
+<{{ tag }} class="pw-block-heading pw-block-heading--{{ level }}">{{ props.text }}</{{ tag }}>

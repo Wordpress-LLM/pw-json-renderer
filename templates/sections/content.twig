@@ -1,0 +1,14 @@
+<section class="pw-section pw-content-section" {% if section.id %}id="{{ section.id }}"{% endif %}>
+    <div class="pw-content-inner">
+        {% for block in props.blocks|default([]) %}
+            {% set block_template = 'blocks/' ~ block.type ~ '.twig' %}
+            {% if block_template is template_exists %}
+                {% include block_template with { block: block, props: block.props|default({}) } %}
+            {% else %}
+                <div class="pw-placeholder">
+                    Block template not found: <strong>{{ block.type }}</strong>
+                </div>
+            {% endif %}
+        {% endfor %}
+    </div>
+</section>

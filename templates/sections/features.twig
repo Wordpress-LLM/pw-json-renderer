@@ -1,0 +1,87 @@
+<section class="pw-section pw-features" {% if section.id %}id="{{ section.id }}"{% endif %}>
+    <div class="pw-features-inner">
+        <div class="pw-features-header">
+            {% if props.eyebrow %}
+                <div class="pw-section-eyebrow">{{ props.eyebrow }}</div>
+            {% endif %}
+            <h2>{{ props.headline }}</h2>
+            {% if props.subhead %}
+                <p>{{ props.subhead }}</p>
+            {% endif %}
+        </div>
+
+        <div class="pw-features-grid">
+            {% for card in props.cards|default([]) %}
+                {% if card.size|default('small') == 'large' %}
+                    <div class="pw-feature-card pw-feature-card-large">
+                        <div>
+                            <h3>{{ card.title }}</h3>
+                            <p>{{ card.description }}</p>
+                            {% if card.cta %}
+                                <a href="{{ card.href|default('#') }}" class="pw-btn-explore">{{ card.cta }}</a>
+                            {% endif %}
+                        </div>
+                        <div class="pw-chart-placeholder">
+                            <div class="pw-chart-header">
+                                <span>Acme Inc. ▾</span>
+                                <div class="pw-chart-avatars">
+                                    <span class="pw-chart-avatar-dot pw-chart-avatar-dot--highlight"></span>
+                                    <span class="pw-chart-avatar-dot pw-chart-avatar-dot--accent"></span>
+                                    <span class="pw-chart-avatar-dot pw-chart-avatar-dot--muted"></span>
+                                </div>
+                            </div>
+                            <div class="pw-chart-bars">
+                                <div class="pw-chart-bar" style="height:35%;"></div>
+                                <div class="pw-chart-bar" style="height:50%;"></div>
+                                <div class="pw-chart-bar" style="height:70%;"></div>
+                                <div class="pw-chart-bar pw-chart-bar--accent" style="height:90%;"></div>
+                                <div class="pw-chart-bar" style="height:55%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+            {% endfor %}
+
+            <div class="pw-feature-card-small-grid">
+                {% for card in props.cards|default([]) %}
+                    {% if card.size|default('small') == 'small' %}
+                        <div class="pw-feature-card">
+                            <h3>{{ card.title }}</h3>
+                            <p>{{ card.description }}</p>
+
+                            {% if card.detail_type|default('') == 'notifications' %}
+                                <div class="pw-notif-list">
+                                    <div class="pw-detail-header">
+                                        <span>Email notification</span>
+                                        <span class="pw-detail-action">Save</span>
+                                    </div>
+                                    <div class="pw-notif-item">New messages, comment, or replies <div class="pw-toggle"></div></div>
+                                    <div class="pw-notif-item">Social emails <div class="pw-toggle"></div></div>
+                                    <div class="pw-notif-item">Announcement and Update <div class="pw-toggle"></div></div>
+                                    <div class="pw-notif-item">Reminders <div class="pw-toggle"></div></div>
+                                </div>
+                            {% endif %}
+
+                            {% if card.detail_type|default('') == 'activity' %}
+                                <div class="pw-activity-list">
+                                    <div class="pw-detail-header">
+                                        <span>Activity</span>
+                                        <span class="pw-detail-action">+ Message</span>
+                                    </div>
+                                    <div class="pw-activity-item">
+                                        <div class="pw-activity-avatar"></div>
+                                        <div><span class="pw-activity-name">Bill Sanders</span><br>Hello <span class="pw-activity-mention">@Hugo Diller</span>, Could you sign the contract before the March 12? Thank you in advance 😊</div>
+                                    </div>
+                                    <div class="pw-activity-item">
+                                        <div class="pw-activity-avatar"></div>
+                                        <div><span class="pw-activity-name">Jane Cooper</span><br>Uploaded new contract</div>
+                                    </div>
+                                </div>
+                            {% endif %}
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>

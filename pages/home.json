@@ -1,0 +1,139 @@
+{
+    "title": "Clause — Contract Management",
+    "sections": [
+        {
+            "id": "hero",
+            "type": "hero",
+            "props": {
+                "eyebrow": "CREATE FOR FAST",
+                "headline_html": "One tool to <span class=\"highlight\">manage</span> contracts and your team",
+                "subhead": "Clause helps legal teams work faster, smarter and more efficiently, delivering the visibility and data-driven insights to mitigate risk and ensure compliance.",
+                "ctas": [
+                    { "text": "Start for Free", "href": "#", "variant": "primary" },
+                    { "text": "Get a Demo", "href": "#", "variant": "secondary" }
+                ],
+                "avatars": [
+                    { "src": "https://i.pravatar.cc/96?img=1", "top": "10%", "left": "8%" },
+                    { "src": "https://i.pravatar.cc/96?img=5", "top": "5%", "right": "10%" },
+                    { "src": "https://i.pravatar.cc/96?img=12", "top": "55%", "left": "5%" },
+                    { "src": "https://i.pravatar.cc/96?img=20", "top": "50%", "right": "6%" }
+                ]
+            }
+        },
+        {
+            "id": "logos",
+            "type": "logos",
+            "props": {
+                "heading": "More than 100+ companies partner",
+                "logos": ["HubSpot", "Dropbox", "Square", "INTERCOM", "grammarly"]
+            }
+        },
+        {
+            "id": "features",
+            "type": "features",
+            "props": {
+                "eyebrow": "FEATURES",
+                "headline": "Latest advanced technologies to ensure everything you needs",
+                "subhead": "Maximize your team's productivity and security with our affordable, user-friendly contract management system.",
+                "cards": [
+                    {
+                        "title": "Dynamic dashboard",
+                        "description": "Clause helps legal teams work faster, smarter and more efficiently, delivering the visibility and data-driven insights to mitigate risk and ensure compliance.",
+                        "cta": "Explore all",
+                        "href": "#",
+                        "size": "large"
+                    },
+                    {
+                        "title": "Smart notifications",
+                        "description": "Easily accessible from the notifications center, calendar or email with the relevant activities.",
+                        "size": "small",
+                        "detail_type": "notifications"
+                    },
+                    {
+                        "title": "Task management",
+                        "description": "Discuss contract queries, manage tasks, secure approvals, track progress in the workspace.",
+                        "size": "small",
+                        "detail_type": "activity"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "integrations",
+            "type": "integrations",
+            "props": {
+                "eyebrow": "INTEGRATIONS",
+                "headline": "Don't replace. Integrate.",
+                "subhead": "We understand the hassle of replacing the long used tools in your process. That's why we integrate tools you use in your day-to-day work.",
+                "cta": { "text": "All Integrations", "href": "#" },
+                "logos": [
+                    "Slack", "Notion", "Trello", "PayPal", "Figma", "Asana", "Google",
+                    "Dribbble", "Evernote", "Zendesk", "Zapier", "Stripe", "Shopify", "Webflow"
+                ]
+            }
+        },
+        {
+            "id": "testimonial",
+            "type": "testimonial",
+            "props": {
+                "quote": "Clause is helping our company to decrease operational expenses and turnaround time, while increasing the compliance, resource allocation and effectiveness of our contract management.",
+                "author": "Darlene Robertson",
+                "role": "Head of Strategy at Mailchimp",
+                "avatar": "https://i.pravatar.cc/96?img=47"
+            }
+        },
+        {
+            "id": "faq",
+            "type": "faq",
+            "props": {
+                "eyebrow": "FAQ",
+                "headline": "Frequently asked questions",
+                "subhead": "Everything you need to know about Clause and contract management.",
+                "items": [
+                    {
+                        "question": "What is Clause and how does it work?",
+                        "answer": "Clause is a contract management platform that helps legal teams work faster and smarter. It provides a centralized workspace for creating, reviewing, approving, and tracking contracts throughout their lifecycle."
+                    },
+                    {
+                        "question": "How long does it take to get started?",
+                        "answer": "Most teams are up and running within a day. Our onboarding process is designed to be simple — import your existing contracts, invite your team, and start managing everything from one place."
+                    },
+                    {
+                        "question": "Can I integrate Clause with my existing tools?",
+                        "answer": "Yes. Clause integrates with over 50 tools including Slack, Notion, Google Workspace, Salesforce, and more. Our API also allows for custom integrations to fit your specific workflow."
+                    },
+                    {
+                        "question": "What security measures are in place?",
+                        "answer": "We take security seriously. Clause is SOC 2 Type II certified, uses AES-256 encryption at rest, TLS 1.3 in transit, and offers SSO, role-based access controls, and full audit logging."
+                    },
+                    {
+                        "question": "Is there a free trial available?",
+                        "answer": "Yes, we offer a 14-day free trial with full access to all features. No credit card required. You can also request a personalized demo from our sales team."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "stats",
+            "type": "stats",
+            "props": {
+                "items": [
+                    { "value": "2021", "label": "Clause Founded" },
+                    { "value": "50K+", "label": "Active Users" },
+                    { "value": "1k+", "label": "Company Partners" }
+                ]
+            }
+        },
+        {
+            "id": "cta-banner",
+            "type": "cta_banner",
+            "props": {
+                "headline_html": "Discover the full scale of <em>Clause</em> capabilities",
+                "ctas": [
+                    { "text": "Get a Demo", "href": "#", "variant": "secondary" },
+                    { "text": "Start for Free", "href": "#", "variant": "primary" }
+                ]
+            }
+        }
+    ]
+}

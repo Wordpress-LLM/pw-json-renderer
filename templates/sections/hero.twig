@@ -1,0 +1,31 @@
+<section class="pw-section pw-hero" {% if section.id %}id="{{ section.id }}"{% endif %}>
+    <div class="pw-hero-avatars">
+        {% if props.avatars is defined %}
+            {% for av in props.avatars %}
+                <img src="{{ av.src }}" alt="" class="pw-hero-avatar" style="top:{{ av.top }};{{ av.left is defined ? 'left:' ~ av.left ~ ';' : '' }}{{ av.right is defined ? 'right:' ~ av.right ~ ';' : '' }}">
+            {% endfor %}
+        {% endif %}
+    </div>
+    <div class="pw-hero-inner">
+        {% if props.eyebrow %}
+            <div class="pw-hero-eyebrow">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect width="14" height="14" rx="3" fill="#2d5a3e"/><path d="M4 5h3a2.5 2.5 0 010 5H4V5z" fill="#fff"/></svg>
+                {{ props.eyebrow }}
+            </div>
+        {% endif %}
+
+        <h1>{{ props.headline_html|default(props.headline)|strip_scripts }}</h1>
+
+        {% if props.subhead %}
+            <p class="pw-hero-sub">{{ props.subhead }}</p>
+        {% endif %}
+
+        {% if props.ctas is defined and props.ctas|length > 0 %}
+            <div class="pw-hero-ctas">
+                {% for cta in props.ctas %}
+                    <a href="{{ cta.href|default('#') }}" class="pw-btn-{{ cta.variant|default('primary') }}">{{ cta.text }}</a>
+                {% endfor %}
+            </div>
+        {% endif %}
+    </div>
+</section>
